@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AR HomeShop | Inicio</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor barra">
+      <a class="marca" href="index.html">AR HomeShop</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">☰</button>
+      <nav class="navegacion" id="navegacion">
+        <a class="activo" href="index.html">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="carrito.html">Carrito <span class="burbuja-carrito" data-contador-carrito>0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="contenedor hero-contenido">
+        <div>
+          <span class="etiqueta">Decoración y tecnología</span>
+          <h1>Visualiza productos en tu espacio antes de comprarlos</h1>
+          <p>
+            Explora lámparas, macetas y parlantes. En las siguientes fases
+            podrás ver cada producto en 3D y realidad aumentada.
+          </p>
+          <div class="hero-acciones">
+            <a class="boton boton-principal" href="catalogo.html">Ver catálogo</a>
+            <a class="boton boton-secundario" href="#destacados">Productos destacados</a>
+          </div>
+        </div>
+
+        <div class="hero-tarjeta">
+          <div class="objeto objeto-1">💡</div>
+          <div class="objeto objeto-2">🪴</div>
+          <div class="objeto objeto-3">🔊</div>
+          <p>Tu espacio, tu estilo, tu elección.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="destacados">
+      <div class="contenedor">
+        <div class="titulo-seccion">
+          <div>
+            <span class="etiqueta">Selección inicial</span>
+            <h2>Productos destacados</h2>
+          </div>
+          <a class="enlace" href="catalogo.html">Ver todos →</a>
+        </div>
+
+        <div class="rejilla-productos" id="productosDestacados"></div>
+      </div>
+    </section>
+
+    <section class="seccion fondo-suave" id="nosotros">
+      <div class="contenedor caracteristicas">
+        <article>
+          <span class="icono">🛒</span>
+          <h3>Compra sencilla</h3>
+          <p>Consulta los productos y sus características desde cualquier dispositivo.</p>
+        </article>
+        <article>
+          <span class="icono">🎨</span>
+          <h3>Variantes de color</h3>
+          <p>Elige la opción que combine mejor con tu espacio.</p>
+        </article>
+        <article>
+          <span class="icono">📱</span>
+          <h3>Preparado para RA</h3>
+          <p>La tienda está diseñada para integrar realidad aumentada en la siguiente fase.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>© 2026 AR HomeShop — Proyecto académico de comercio electrónico.</p>
+    </div>
+  </footer>
+
+  <script src="js/productos.js"></script>
+  <script src="js/carrito.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

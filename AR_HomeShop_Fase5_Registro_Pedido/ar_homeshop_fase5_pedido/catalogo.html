@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AR HomeShop | Catálogo</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor barra">
+      <a class="marca" href="index.html">AR HomeShop</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">☰</button>
+      <nav class="navegacion" id="navegacion">
+        <a href="index.html">Inicio</a>
+        <a class="activo" href="catalogo.html">Catálogo</a>
+        <a href="index.html#nosotros">Nosotros</a>
+        <a href="carrito.html">Carrito <span class="burbuja-carrito" data-contador-carrito>0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="seccion">
+    <div class="contenedor">
+      <div class="cabecera-pagina">
+        <span class="etiqueta">Nuestros productos</span>
+        <h1>Catálogo</h1>
+        <p>Selecciona un producto para consultar sus detalles y opciones disponibles.</p>
+      </div>
+
+      <div class="barra-filtros">
+        <input id="buscador" type="search" placeholder="Buscar producto..." aria-label="Buscar producto">
+        <select id="filtroColor" aria-label="Filtrar por color">
+          <option value="">Todos los colores</option>
+          <option value="Blanca">Blanca</option>
+          <option value="Negra">Negra</option>
+          <option value="Verde">Verde</option>
+          <option value="Negro">Negro</option>
+          <option value="Azul">Azul</option>
+        </select>
+      </div>
+
+      <p class="contador" id="contadorProductos"></p>
+      <div class="rejilla-productos" id="catalogoProductos"></div>
+      <div class="mensaje-vacio oculto" id="mensajeVacio">
+        No se encontraron productos con esos criterios.
+      </div>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>© 2026 AR HomeShop — Proyecto académico de comercio electrónico.</p>
+    </div>
+  </footer>
+
+  <script src="js/productos.js"></script>
+  <script src="js/catalogo.js"></script>
+  <script src="js/carrito.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

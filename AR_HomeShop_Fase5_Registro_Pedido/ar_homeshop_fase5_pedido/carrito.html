@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AR HomeShop | Carrito</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor barra">
+      <a class="marca" href="index.html">AR HomeShop</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">☰</button>
+      <nav class="navegacion" id="navegacion">
+        <a href="index.html">Inicio</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="index.html#nosotros">Nosotros</a>
+        <a class="activo" href="carrito.html">Carrito <span class="burbuja-carrito" data-contador-carrito>0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="seccion">
+    <div class="contenedor">
+      <div class="cabecera-pagina">
+        <span class="etiqueta">Tu selección</span>
+        <h1>Carrito de compras</h1>
+        <p>Modifica cantidades, elimina productos y registra una compra simulada.</p>
+      </div>
+
+      <div class="carrito-layout">
+        <section>
+          <div id="listaCarrito"></div>
+          <div class="mensaje-vacio oculto" id="carritoVacio">
+            Tu carrito está vacío. <a class="enlace" href="catalogo.html">Explorar productos</a>
+          </div>
+        </section>
+
+        <aside class="resumen-carrito">
+          <h2>Resumen</h2>
+          <div class="fila-resumen">
+            <span>Productos</span>
+            <strong id="resumenCantidad">0</strong>
+          </div>
+          <div class="fila-resumen">
+            <span>Subtotal</span>
+            <strong id="resumenSubtotal">S/ 0.00</strong>
+          </div>
+          <div class="fila-resumen total">
+            <span>Total</span>
+            <strong id="resumenTotal">S/ 0.00</strong>
+          </div>
+          <button class="boton boton-principal boton-ancho" id="finalizarCompra">
+            Finalizar compra
+          </button>
+          <button class="boton boton-secundario boton-ancho" id="vaciarCarrito">
+            Vaciar carrito
+          </button>
+          <p class="nota-resumen">La compra es simulada y se registra en la base de datos SQLite.</p>
+        </aside>
+      </div>
+
+      <section class="formulario-pedido oculto" id="seccionFormularioPedido">
+        <div class="titulo-seccion">
+          <div>
+            <span class="etiqueta">Registro de pedido</span>
+            <h2>Datos del cliente</h2>
+          </div>
+        </div>
+
+        <form id="formularioPedido" class="form-grid">
+          <label>
+            <span>Nombre completo *</span>
+            <input type="text" id="cliente" placeholder="Ejemplo: Juan Pérez" required>
+          </label>
+
+          <label>
+            <span>Correo electrónico *</span>
+            <input type="email" id="correo" placeholder="cliente@correo.com" required>
+          </label>
+
+          <label>
+            <span>Teléfono</span>
+            <input type="tel" id="telefono" placeholder="Ejemplo: 999999999">
+          </label>
+
+          <label>
+            <span>Dirección</span>
+            <input type="text" id="direccion" placeholder="Ejemplo: Arequipa, Perú">
+          </label>
+
+          <div class="acciones-formulario">
+            <button type="submit" class="boton boton-principal" id="registrarPedido">
+              Registrar pedido
+            </button>
+            <button type="button" class="boton boton-secundario" id="cancelarPedido">
+              Cancelar
+            </button>
+          </div>
+        </form>
+
+        <div class="mensaje-api oculto" id="mensajeApi"></div>
+      </section>
+
+      <section class="confirmacion-pedido oculto" id="confirmacionPedido">
+        <span class="etiqueta">Pedido registrado</span>
+        <h2>Compra simulada completada</h2>
+        <p id="detalleConfirmacion"></p>
+        <a class="boton boton-principal" href="catalogo.html">Volver al catálogo</a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>© 2026 AR HomeShop — Proyecto académico de comercio electrónico.</p>
+    </div>
+  </footer>
+
+  <script src="js/productos.js"></script>
+  <script src="js/carrito.js"></script>
+  <script src="js/carrito-pagina.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
